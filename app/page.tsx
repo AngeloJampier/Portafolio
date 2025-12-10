@@ -3,5 +3,5 @@
 import Layout from '@/components/Layout';
 
 export default function RootPage() {
-  return <Layout />;
+  return <Layout>{null}</Layout>;
 }

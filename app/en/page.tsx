@@ -5,7 +5,7 @@ const Layout = dynamic(() => import('@/components/Layout'), {
 });
 
 export default function EnglishPage() {
-  return <Layout />;
+  return <Layout>{null}</Layout>;
 }
 
 export async function generateMetadata() {

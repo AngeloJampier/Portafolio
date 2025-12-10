@@ -2,14 +2,14 @@
 
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FiMenu, FiX } from "react-icons/fi";
+import { FiMenu, FiX, FiGlobe } from "react-icons/fi";
 import { useLanguage } from "@/hooks/useLanguage";
 import LanguageSwitch from "./LanguageSwitch";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const { lang, t } = useLanguage();
+  const { lang, t, switchLang } = useLanguage();
 
   const navItems = [
     { name: t("navbar.home"), href: "#home" },
@@ -71,6 +71,12 @@ export default function Navbar() {
   const toggleSidebar = useCallback(() => {
     setIsOpen((prev) => !prev);
   }, []);
+
+  // Handle language toggle
+  const toggleLanguage = useCallback(() => {
+    const newLang = lang === 'en' ? 'es' : 'en';
+    switchLang(newLang);
+  }, [lang, switchLang]);
 
 
   // Close sidebar when clicking outside
@@ -205,10 +211,10 @@ export default function Navbar() {
                 whileTap={{ scale: 0.95 }}
                 onClick={toggleLanguage}
                 className="flex items-center gap-3 w-full text-left text-white/80 hover:text-white hover:bg-white/10 transition-all duration-300 py-3 px-4 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 focus:ring-offset-transparent rounded-lg text-base font-medium min-h-[52px] touch-manipulation"
-                aria-label={`Switch to ${language === 'en' ? 'Español' : 'English'}`}
+                aria-label={`Switch to ${lang === 'en' ? 'Español' : 'English'}`}
               >
                 <FiGlobe className="text-lg flex-shrink-0" />
-                <span>{language === 'en' ? 'Español' : 'English'}</span>
+                <span>{lang === 'en' ? 'Español' : 'English'}</span>
               </motion.button>
             </div>
 
@@ -217,7 +223,7 @@ export default function Navbar() {
               role="navigation"
               aria-label="Mobile navigation"
             >
-              {translatedNavItems.map((item, index) => (
+              {navItems.map((item, index) => (
                 <motion.button
                   key={item.name}
                   initial={{ opacity: 0, x: -20 }}

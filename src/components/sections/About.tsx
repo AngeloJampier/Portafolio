@@ -56,7 +56,7 @@ export default function About() {
         timerRef.current = null;
       }
     };
-  }, [currentCommand, isInView]);
+  }, [currentCommand, isInView, terminalCommands]);
 
   // Clean up timer on unmount
   useEffect(() => {

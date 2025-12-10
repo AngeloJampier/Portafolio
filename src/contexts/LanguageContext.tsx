@@ -201,7 +201,7 @@ const translations = {
 interface LanguageContextType {
   language: Language;
   setLanguage: (lang: Language) => void;
-  t: (key: string) => string;
+  t: (key: string) => string | string[];
 }
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
@@ -243,8 +243,11 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
   };
 
   // Función de traducción
-  const t = (key: string): string => {
-    return translations[language][key as keyof typeof translations.en] || key;
+  const t = (key: string): string | string[] => {
+    const value = translations[language][key as keyof typeof translations.en];
+    if (value === undefined) return key;
+    // Si es un array, retornarlo como está; si es string, retornarlo
+    return Array.isArray(value) ? value : String(value);
   };
 
   const value = {

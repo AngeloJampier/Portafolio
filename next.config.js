@@ -14,11 +14,14 @@
 const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
-  // Static export for GitHub Pages and Azure Static Web Apps deployment
-  output: "export",
-  trailingSlash: true,
+  // Static export disabled for Vercel deployment (middleware requires server-side rendering)
+  // Uncomment the following lines if deploying to static hosting (GitHub Pages, Azure Static Web Apps):
+  // output: "export",
+  // trailingSlash: true,
   images: {
-    unoptimized: true,
+    // For Vercel, images are optimized by default
+    // Uncomment the following line if using static export:
+    // unoptimized: true,
   },
   // Environment variables for local testing
   env: {

@@ -44,16 +44,6 @@ export function middleware(request: NextRequest) {
     });
   }
 
-  // Set language cookie based on current path
-  const response = NextResponse.next();
-  response.cookies.set('lang', lang, {
-    path: '/',
-    maxAge: 60 * 60 * 24 * 365, // 1 year
-    httpOnly: false,
-    secure: process.env.NODE_ENV === 'production',
-    sameSite: 'lax',
-  });
-
   return response;
 }
 

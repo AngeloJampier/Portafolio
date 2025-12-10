@@ -13,7 +13,7 @@ interface PageProps {
 }
 
 export default function Page({ params }: PageProps) {
-  return <Layout />;
+  return <Layout>{null}</Layout>;
 }
 
 export function generateStaticParams() {
