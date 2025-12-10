@@ -14,7 +14,7 @@
 
 'use client';
 
-import React, { useState } from "react";
+import React, { useState, useRef, useCallback } from "react";
 import { motion } from "framer-motion";
 import { useForm } from "react-hook-form";
 import { useLanguage } from "@/hooks/useLanguage";
@@ -62,6 +62,10 @@ export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  
+  // Refs para prevenir envíos duplicados (Next.js 13+ issue)
+  const isSubmittingRef = useRef(false);
+  const lastSubmitIdRef = useRef<string | null>(null);
 
   // Toast notification state
   const [showToast, setShowToast] = useState(false);
@@ -81,74 +85,169 @@ export default function Contact() {
   /**
    * Show toast notification
    */
-  const showToastNotification = (message: string, type: ToastType) => {
+  const showToastNotification = useCallback((message: string, type: ToastType) => {
     setToastMessage(message);
     setToastType(type);
     setShowToast(true);
+  }, []);
+
+  /**
+   * Helper function to send email via EmailJS
+   * @param templateId - EmailJS template ID
+   * @param templateParams - Template parameters
+   */
+  const sendEmail = async (templateId: string, templateParams: Record<string, string>) => {
+    const SERVICE_ID = "service_4tgii67";
+    const PUBLIC_KEY = "7kSQB0hQCdvxHkLj2";
+
+    const requestBody = {
+      service_id: SERVICE_ID,
+      template_id: templateId,
+      user_id: PUBLIC_KEY,
+      template_params: templateParams,
+    };
+
+    console.log("📤 Enviando email con EmailJS:", {
+      service_id: SERVICE_ID,
+      template_id: templateId,
+      user_id: PUBLIC_KEY.substring(0, 5) + "...", // Solo mostrar primeros caracteres por seguridad
+    });
+
+    const response = await fetch(
+      "https://api.emailjs.com/api/v1.0/email/send",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(requestBody),
+      }
+    );
+
+    if (!response.ok) {
+      const errorText = await response.text();
+      console.error("❌ EmailJS Error Details:", {
+        status: response.status,
+        statusText: response.statusText,
+        error: errorText,
+        requestBody: {
+          ...requestBody,
+          user_id: PUBLIC_KEY.substring(0, 5) + "...",
+        },
+      });
+      
+      // Intentar parsear el error como JSON
+      let errorMessage = `Error al enviar email (${response.status})`;
+      try {
+        const errorJson = JSON.parse(errorText);
+        errorMessage = errorJson.text || errorJson.message || errorMessage;
+      } catch {
+        errorMessage = errorText || errorMessage;
+      }
+      
+      throw new Error(errorMessage);
+    }
+
+    // EmailJS puede devolver "OK" como texto plano o JSON
+    const responseText = await response.text();
+    let responseData;
+    
+    try {
+      responseData = JSON.parse(responseText);
+    } catch {
+      // Si no es JSON, es probablemente "OK" o un mensaje de texto
+      responseData = { status: "success", message: responseText };
+    }
+    
+    console.log("✅ EmailJS Response:", responseData);
+    return responseData;
   };
 
   /**
    * Form submission handler
-   * Calls EmailJS directly from the browser
+   * Sends two emails: one to the owner and one auto-reply to the sender
    * @param data - Form data from React Hook Form
    */
-  const onSubmit = async (data: FormData) => {
+  const onSubmit = useCallback(async (data: FormData, event?: React.BaseSyntheticEvent) => {
+    // Prevenir comportamiento por defecto del formulario
+    if (event) {
+      event.preventDefault();
+    }
+
+    // Crear un ID único para este envío
+    const submitId = `${Date.now()}-${Math.random()}`;
+    
+    // Prevenir envíos duplicados (Next.js 13+ puede ejecutar handleSubmit dos veces)
+    if (isSubmittingRef.current || isSubmitting) {
+      // Si es el mismo submit (mismo timestamp), ignorar
+      if (lastSubmitIdRef.current && submitId.startsWith(lastSubmitIdRef.current.split('-')[0])) {
+        console.warn("⚠️ Duplicate submit detected (Next.js StrictMode), ignoring");
+        return;
+      }
+      console.warn("⚠️ Form submission already in progress, ignoring duplicate submit");
+      return;
+    }
+
+    lastSubmitIdRef.current = submitId;
+    isSubmittingRef.current = true;
     setIsSubmitting(true);
     setSubmitError(null);
 
     try {
-      // EmailJS configuration (client-side only)
-      const SERVICE_ID = "service_hxaf188";
-      const TEMPLATE_ID = "template_csic1ln";
-      const PUBLIC_KEY = "u0Q7pzBoYs7QFT9e9";
+      // Get current date in a readable format
+      const currentDate = new Date().toLocaleString("es-ES", {
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+      });
 
-      // Call EmailJS API directly from browser
-      const response = await fetch(
-        "https://api.emailjs.com/api/v1.0/email/send",
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            service_id: SERVICE_ID,
-            template_id: TEMPLATE_ID,
-            user_id: PUBLIC_KEY,
-            template_params: {
-              from_name: data.name,
-              from_email: data.email,
-              subject: data.subject,
-              message: data.message,
-              to_email: "angelo.20jcp@gmail.com",
-              reply_to: data.email,
-            },
-          }),
-        }
+      // Template IDs
+      const TEMPLATE_TO_OWNER = "template_sxqkapx"; // Email to angelo.20jcp@gmail.com
+      const TEMPLATE_AUTO_REPLY = "template_soxos9v"; // Auto-reply to sender
+
+      // Portfolio URL
+      const portfolioUrl = typeof window !== "undefined" 
+        ? window.location.origin 
+        : "https://portafolio-6bhh.vercel.app";
+
+      // Send email to owner (angelo.20jcp@gmail.com)
+      const ownerEmailParams = {
+        from_name: data.name,
+        from_email: data.email,
+        subject: data.subject,
+        message: data.message,
+        date: currentDate,
+        reply_to: data.email,
+      };
+
+      console.log("📧 Enviando email al propietario...");
+      await sendEmail(TEMPLATE_TO_OWNER, ownerEmailParams);
+      console.log("✅ Email al propietario enviado correctamente");
+
+      // Send auto-reply to sender
+      const autoReplyParams = {
+        from_name: data.name,
+        from_email: data.email,
+        message: data.message,
+        date: currentDate,
+        portfolio_url: portfolioUrl,
+      };
+
+      console.log("📧 Enviando auto-respuesta al remitente...");
+      await sendEmail(TEMPLATE_AUTO_REPLY, autoReplyParams);
+      console.log("✅ Auto-respuesta enviada correctamente");
+
+      // Success
+      setIsSubmitted(true);
+      reset();
+      showToastNotification(
+        t("contact.messageSent"),
+        "success"
       );
-
-      if (response.ok) {
-        console.log("✅ Form submitted successfully!");
-        console.log("📧 Email sent to: angelo.20jcp@gmail.com");
-        setIsSubmitted(true);
-        reset();
-        showToastNotification(
-          t("contact.messageSent"),
-          "success"
-        );
-      } else {
-        const errorText = await response.text();
-        console.error("❌ EmailJS API Error:");
-        console.error("Status:", response.status);
-        console.error("Response:", errorText);
-        console.error("Request payload:", {
-          service_id: SERVICE_ID,
-          template_id: TEMPLATE_ID,
-          user_id: PUBLIC_KEY,
-        });
-        throw new Error(`EmailJS Error: ${errorText || response.status}`);
-      }
     } catch (error) {
-      console.error("Form submission error:", error);
+      console.error("❌ Form submission error:", error);
       const errorMessage =
         error instanceof Error
           ? error.message
@@ -157,9 +256,14 @@ export default function Contact() {
       setSubmitError(errorMessage);
       showToastNotification(errorMessage, "error");
     } finally {
+      isSubmittingRef.current = false;
       setIsSubmitting(false);
+      // Limpiar el ID después de un delay para permitir nuevos envíos
+      setTimeout(() => {
+        lastSubmitIdRef.current = null;
+      }, 1000);
     }
-  };
+  }, [isSubmitting, t, reset, showToastNotification]);
 
   // Social and Personal Links - Update these URLs as needed
   const contactInfo: ContactInfoItem[] = [
@@ -404,7 +508,10 @@ export default function Contact() {
                   </motion.div>
                 ) : (
                   <form
-                    onSubmit={handleSubmit(onSubmit)}
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      handleSubmit(onSubmit)(e);
+                    }}
                     className="space-y-6"
                     noValidate
                   >

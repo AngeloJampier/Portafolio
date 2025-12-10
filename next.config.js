@@ -25,9 +25,9 @@ const nextConfig = {
   },
   // Environment variables for local testing
   env: {
-    EMAILJS_SERVICE_ID: process.env.EMAILJS_SERVICE_ID || "service_hxaf188",
-    EMAILJS_TEMPLATE_ID: process.env.EMAILJS_TEMPLATE_ID || "template_csic1ln",
-    EMAILJS_PUBLIC_KEY: process.env.EMAILJS_PUBLIC_KEY || "u0Q7pzBoYs7QFT9e9",
+    EMAILJS_SERVICE_ID: process.env.EMAILJS_SERVICE_ID || "service_4tgii67",
+    EMAILJS_TEMPLATE_ID: process.env.EMAILJS_TEMPLATE_ID || "template_sxqkapx",
+    EMAILJS_PUBLIC_KEY: process.env.EMAILJS_PUBLIC_KEY || "7kSQB0hQCdvxHkLj2",
   },
 };
 
