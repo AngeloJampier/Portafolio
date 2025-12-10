@@ -1,0 +1,199 @@
+{
+  "navbar": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "experience": "Experiencia",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "developer": "Desarrollador Frontend especializado en",
+    "react": "React",
+    "reactNative": "React Native",
+    "aiIntegration": "e integración de IA",
+    "passionate": "Apasionado por crear interfaces modernas, consumo eficiente de APIs y optimización de rendimiento. Experiencia con integración de IA y automatización de pruebas usando Cypress y Selenium.",
+    "getInTouch": "Ponte en Contacto",
+    "resume": "Currículum",
+    "connectWithMe": "Conecta Conmigo"
+  },
+  "about": {
+    "aboutMe": "Sobre Mí",
+    "passionate": "Apasionado por la tecnología, el software de código abierto y el aprendizaje continuo",
+    "hello": "¡Hola Mundo! 🌍",
+    "description1": "Soy Angelo, un apasionado Desarrollador Frontend con experiencia en React, React Native y tecnologías web modernas. Mi viaje en tecnología comenzó con la curiosidad por crear interfaces hermosas y ha evolucionado hacia una dedicación para construir aplicaciones eficientes y escalables.",
+    "description2": "Con más de 3 años de experiencia en desarrollo frontend, me he especializado en crear interfaces modernas, optimizar el rendimiento e integrar características de IA en aplicaciones fáciles de usar.",
+    "whatDrivesMe": "Lo que me motiva 🚀",
+    "drives": [
+      "Crear interfaces de usuario modernas y responsivas con React y React Native",
+      "Optimizar el rendimiento y la experiencia del usuario",
+      "Integrar características de IA y pruebas de automatización con Cypress",
+      "Construir APIs eficientes y gestionar el estado de aplicaciones"
+    ],
+    "philosophy": "Construye interfaces que los usuarios amen, código que los desarrolladores admiren."
+  },
+  "skills": {
+    "skillsTechnologies": "Habilidades y Tecnologías",
+    "comprehensive": "Un conjunto completo de herramientas construido a través de experiencia práctica y aprendizaje continuo",
+    "programmingLanguages": "Tecnologías Frontend",
+    "stylingUi": "Estilos y UI",
+    "toolsTesting": "Herramientas y Testing",
+    "learningJourney": "Trayectoria de Aprendizaje",
+    "journey": {
+      "aiIntegration": {
+        "period": "2024 - Actualidad",
+        "title": "Integración de IA y Frontend Avanzado",
+        "description": "Integración de características de IA en aplicaciones React, gestión avanzada de estado y técnicas de optimización de rendimiento."
+      },
+      "reactNative": {
+        "period": "2023 - 2024",
+        "title": "React Native y Desarrollo Móvil",
+        "description": "Construcción de aplicaciones móviles multiplataforma, integración de APIs y automatización de pruebas con Cypress y Selenium."
+      },
+      "functionalAnalyst": {
+        "period": "2021 - 2023",
+        "title": "Analista Funcional",
+        "description": "Análisis de negocio, recopilación de requisitos, documentación de procesos y coordinación entre equipos de desarrollo y clientes."
+      },
+      "frontendFoundations": {
+        "period": "2020 - 2021",
+        "title": "Fundamentos de Desarrollo Frontend",
+        "description": "Dominio de React, Angular, TypeScript y frameworks CSS modernos. Construcción de aplicaciones web responsivas e integración de APIs REST."
+      }
+    },
+    "technologies": {
+      "react": "React",
+      "reactNative": "React Native",
+      "angular": "Angular",
+      "typescript": "TypeScript",
+      "javascript": "JavaScript",
+      "html5": "HTML5",
+      "css3": "CSS3",
+      "tailwind": "Tailwind CSS",
+      "materialUi": "Material UI",
+      "git": "Git",
+      "github": "GitHub",
+      "cypress": "Cypress",
+      "selenium": "Selenium"
+    }
+  },
+  "projects": {
+    "featuredProjects": "Proyectos Destacados",
+    "showcase": "Una muestra de mi trabajo en desarrollo frontend, aplicaciones móviles y proyectos de integración de IA",
+    "viewGithub": "Ver Perfil de GitHub",
+    "exploreMore": "Explorar Más Proyectos",
+    "moreDescription": "¡Revisa mi perfil de GitHub para más proyectos, contribuciones y muestras de código. Siempre estoy trabajando en algo nuevo!",
+    "keyContributions": "Contribuciones Clave",
+    "gasonet": {
+      "title": "Gasonet — Plataforma de Gestión de Suministro de Combustible",
+      "role": "Desarrollador Frontend / QA Funcional",
+      "description": "Un sistema diseñado para controlar, monitorear y optimizar el suministro de combustible para flotas grandes de vehículos. La plataforma incluye módulos administrativos avanzados, flujos de solicitudes, registros de consumo e informes operativos.",
+      "contributions": [
+        "Desarrollé módulos de UI escalables usando Kotlin, siguiendo una arquitectura basada en componentes.",
+        "Integré flujos de frontend con APIs basadas en MongoDB, asegurando manejo seguro y eficiente de datos.",
+        "Implementé validaciones de negocio, reglas funcionales y optimización de flujos de usuario para mejor eficiencia operativa.",
+        "Ejecuté pruebas funcionales, seguimiento de defectos y generé evidencia QA para ciclos de liberación."
+      ]
+    },
+    "redcol": {
+      "title": "REDCOL — Backoffice Administrativo y Gestión de Flota",
+      "role": "Desarrollador Frontend y Analista Funcional",
+      "description": "Plataforma de backoffice para gestionar usuarios, solicitudes de combustible, vehículos de flota, tarjetas inteligentes/sensores y dashboards de consumo para control operativo.",
+      "contributions": [
+        "Desarrollé módulos principales del backoffice usando Angular, incluyendo login, manejo de roles, UI base y flujo de navegación.",
+        "Diseñé flujos funcionales completos, manejo de sesiones y reglas de validación en todo el sistema.",
+        "Creé documentación técnica, historias de usuario y casos de prueba para la primera liberación de la plataforma."
+      ]
+    },
+    "adelaHR": {
+      "title": "AdelaHR — Plataforma de Recursos Humanos Móvil y Web",
+      "role": "Desarrollador React • Ingeniero QA • Analista Funcional",
+      "description": "Una solución digital de RRHH para empresas, incluyendo seguimiento de asistencia, documentos de empleados, boletas de pago, solicitudes de crédito y procesos administrativos. Cuenta con versión web (Angular) y aplicación móvil (React Native).",
+      "contributions": [
+        "Desarrollé características para la aplicación React Native, incluyendo autenticación, asistencia, documentación y vistas de dashboard.",
+        "Implementé la plataforma Web en Angular, ajustando pantallas de UI, integraciones y reglas de negocio.",
+        "Automatizé escenarios de pruebas end-to-end usando Cypress, asegurando confiabilidad de flujos críticos.",
+        "Diseñé la matriz completa de pruebas QA, recopilé requerimientos y realicé análisis funcional detallado.",
+        "Mejoré interacciones UX/UI y proporcioné soporte para pruebas de integración backend."
+      ]
+    }
+  },
+  "experience": {
+    "professionalExperience": "Experiencia Profesional",
+    "workExperience": "Experiencia Laboral",
+    "education": "Educación",
+    "certifications": "Certificaciones",
+    "journey": "Mi trayectoria profesional en desarrollo de software y análisis de negocio",
+    "moventiTitle": "Developer / Ingeniero de IA – Moventi",
+    "moventiPeriod": "Ago 2024 – Actualidad",
+    "moventiResp": [
+      "Desarrollo de componentes escalables utilizando React y Hooks",
+      "Construcción de interfaces móviles con React Native integradas con módulos Java",
+      "Implementación de IA en funcionalidades clave para automatizar procesos",
+      "Consumo de microservicios y APIs, optimizando el rendimiento del frontend",
+      "Integración con bases de datos SQL y MongoDB",
+      "Validación automatizada mediante Cypress y Selenium"
+    ],
+    "bizflowTitle": "Analista Funcional – Bizflow",
+    "bizflowPeriod": "Nov 2021 – May 2023",
+    "bizflowResp": [
+      "Desarrollo de funcionalidades con JavaScript y SQL",
+      "Creación de reportes automatizados y dashboards",
+      "Coordinación funcional con equipos de desarrollo y soporte",
+      "Documentación técnica y levantamiento de información con el cliente"
+    ],
+    "systemsEngineering": "Bachiller en Ingeniería de Sistemas",
+    "untels": "Universidad Nacional Tecnológica de Lima Sur - UNTELS",
+    "frontendReactCoderhouse": "Desarrollo Frontend con React",
+    "coderhouse": "CoderHouse",
+    "intermediateEnglish": "Inglés Intermedio",
+    "untelsInstitution": "Universidad Nacional Tecnológica de Lima Sur - UNTELS",
+    "online": "En línea",
+    "reactJsCoderhouse": "React JS – CoderHouse",
+    "javascriptCoderhouse": "JavaScript – CoderHouse",
+    "mongodbUdemy": "MongoDB – Udemy",
+    "scrumCertified": "Scrum Fundamentals Certified (SFC™)",
+    "ibmInstana": "IBM automation intermediate instana – Credly"
+  },
+  "contact": {
+    "contactMe": "Contáctame",
+    "description": "¡Trabajemos juntos! No dudes en contactarme para oportunidades o simplemente para saludar.",
+    "startConversation": "Iniciemos una Conversación",
+    "conversationDescription": "Siempre estoy abierto a discutir nuevas oportunidades, proyectos interesantes o simplemente charlar sobre tecnología. No dudes en contactarme a través de cualquiera de los canales a continuación.",
+    "quickConnect": "Conexión Rápida",
+    "sendMessageTitle": "Enviar un Mensaje",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "sendMessage": "Enviar Mensaje",
+    "sending": "Enviando...",
+    "messageSent": "¡Mensaje enviado exitosamente!",
+    "messageError": "Error al enviar mensaje. Por favor, inténtalo de nuevo.",
+    "location": "Ubicación",
+    "phone": "Teléfono"
+  },
+  "footer": {
+    "thanksForVisiting": "¡Gracias por Visitar!",
+    "description": "Este portafolio muestra mi trayectoria como estudiante de Ciencias de la Computación apasionado por el código abierto, Linux y las tecnologías en la nube. ¡Construyamos algo increíble juntos!",
+    "hostedWith": "Alojado con",
+    "on": "en",
+    "backToTop": "Volver Arriba",
+    "viewSource": "Ver Código",
+    "quote": "Aprende profundamente, construye simplemente y deja que el código hable.",
+    "copyright": "Todos los derechos reservados."
+  },
+  "language": {
+    "switch": "Cambiar Idioma"
+  },
+  "404": {
+    "title": "Página No Encontrada",
+    "description": "La página que buscas parece haberse perdido en el vacío digital. ¡No te preocupes, incluso los mejores desarrolladores encuentran errores 404!",
+    "requestedPage": "pagina-solicitada",
+    "noSuchFile": "No existe el archivo o directorio",
+    "nothingHere": "nada_aqui.txt",
+    "goHome": "Ir al Inicio",
+    "goBack": "Regresar"
+  }
+}

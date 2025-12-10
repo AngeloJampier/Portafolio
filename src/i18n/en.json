@@ -1,0 +1,199 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "developer": "Frontend Developer specializing in",
+    "react": "React",
+    "reactNative": "React Native",
+    "aiIntegration": "and AI integration",
+    "passionate": "Passionate about creating modern interfaces, efficient API consumption, and performance optimization. Experience with AI integration and test automation using Cypress and Selenium.",
+    "getInTouch": "Get In Touch",
+    "resume": "Resume",
+    "connectWithMe": "Connect with Me"
+  },
+  "about": {
+    "aboutMe": "About Me",
+    "passionate": "Passionate about technology, open-source software, and continuous learning",
+    "hello": "Hello, World! 🌍",
+    "description1": "I'm Angelo, a passionate Frontend Developer with experience in React, React Native, and modern web technologies. My journey in tech began with a curiosity for creating beautiful user interfaces and has evolved into a dedication to building efficient, scalable applications.",
+    "description2": "With over 3 years of experience in frontend development, I've specialized in creating modern interfaces, optimizing performance, and integrating AI features into user-friendly applications.",
+    "whatDrivesMe": "What Drives Me 🚀",
+    "drives": [
+      "Creating modern, responsive user interfaces with React and React Native",
+      "Optimizing application performance and user experience",
+      "Integrating AI features and automation testing with Cypress",
+      "Building efficient APIs and managing application state"
+    ],
+    "philosophy": "Build interfaces that users love, code that developers admire."
+  },
+  "skills": {
+    "skillsTechnologies": "Skills & Technologies",
+    "comprehensive": "A comprehensive toolkit built through hands-on experience and continuous learning",
+    "programmingLanguages": "Frontend Technologies",
+    "stylingUi": "Styling & UI",
+    "toolsTesting": "Tools & Testing",
+    "learningJourney": "Learning Journey",
+    "journey": {
+      "aiIntegration": {
+        "period": "2024 - Present",
+        "title": "AI Integration & Advanced Frontend",
+        "description": "Integrating AI features into React applications, advanced state management, and performance optimization techniques."
+      },
+      "reactNative": {
+        "period": "2023 - 2024",
+        "title": "React Native & Mobile Development",
+        "description": "Building cross-platform mobile applications, API integration, and testing automation with Cypress and Selenium."
+      },
+      "functionalAnalyst": {
+        "period": "2021 - 2023",
+        "title": "Functional Analyst",
+        "description": "Business analysis, requirements gathering, process documentation, and coordination between development teams and clients."
+      },
+      "frontendFoundations": {
+        "period": "2020 - 2021",
+        "title": "Frontend Development Foundations",
+        "description": "Mastering React, Angular, TypeScript, and modern CSS frameworks. Building responsive web applications and REST API integration."
+      }
+    },
+    "technologies": {
+      "react": "React",
+      "reactNative": "React Native",
+      "angular": "Angular",
+      "typescript": "TypeScript",
+      "javascript": "JavaScript",
+      "html5": "HTML5",
+      "css3": "CSS3",
+      "tailwind": "Tailwind CSS",
+      "materialUi": "Material UI",
+      "git": "Git",
+      "github": "GitHub",
+      "cypress": "Cypress",
+      "selenium": "Selenium"
+    }
+  },
+  "projects": {
+    "featuredProjects": "Featured Projects",
+    "showcase": "A showcase of my work in frontend development, mobile apps, and AI integration projects",
+    "viewGithub": "View GitHub Profile",
+    "exploreMore": "Explore More Projects",
+    "moreDescription": "Check out my GitHub profile for more projects, contributions, and code samples. I'm always working on something new!",
+    "keyContributions": "Key Contributions",
+    "gasonet": {
+      "title": "Gasonet — Fuel Supply Management Platform",
+      "role": "Frontend Developer / QA Functional",
+      "description": "A system designed to control, monitor, and optimize fuel supply for large vehicle fleets. The platform includes advanced administrative modules, request flows, consumption records, and operational reporting.",
+      "contributions": [
+        "Developed scalable UI modules using Kotlin, following component-driven architecture.",
+        "Integrated frontend workflows with MongoDB-based APIs, ensuring secure and efficient data handling.",
+        "Implemented business validations, functional rules, and optimization of user flows for better operational efficiency.",
+        "Executed functional testing, defect tracking, and generated QA evidence for release cycles."
+      ]
+    },
+    "redcol": {
+      "title": "REDCOL — Administrative Backoffice & Fleet Management",
+      "role": "Frontend Developer & Functional Analyst",
+      "description": "Backoffice platform for managing users, fuel requests, fleet vehicles, smart cards/sensors, and consumption dashboards for operational control.",
+      "contributions": [
+        "Developed core modules of the backoffice using Angular, including login, role handling, UI base, and navigation flow.",
+        "Designed complete functional flows, session handling, and validation rules across the system.",
+        "Created technical documentation, user stories, and test cases for the first release of the platform."
+      ]
+    },
+    "adelaHR": {
+      "title": "AdelaHR — Human Resources Mobile & Web Platform",
+      "role": "React Developer • QA Engineer • Functional Analyst",
+      "description": "A digital HR solution for companies, including attendance tracking, employee documents, payroll slips, credit requests, and administrative processes. Features both a web version (Angular) and a mobile app (React Native).",
+      "contributions": [
+        "Developed features for the React Native app, including authentication, attendance, documentation, and dashboard views.",
+        "Implemented the Web platform in Angular, adjusting UI screens, integrations, and business rules.",
+        "Automated end-to-end test scenarios using Cypress, ensuring reliability of critical workflows.",
+        "Designed the full QA test matrix, gathered requirements, and performed detailed functional analysis.",
+        "Improved UX/UI interactions and provided support for backend integration testing."
+      ]
+    }
+  },
+  "experience": {
+    "professionalExperience": "Professional Experience",
+    "workExperience": "Work Experience",
+    "education": "Education",
+    "certifications": "Certifications",
+    "journey": "My professional journey in software development and business analysis",
+    "moventiTitle": "Developer / AI Engineer – Moventi",
+    "moventiPeriod": "Aug 2024 – Present",
+    "moventiResp": [
+      "Developing scalable frontend components using React, Hooks, and TypeScript.",
+      "Building mobile interfaces with React Native integrated with Java modules.",
+      "Implementing AI-driven features to automate processes and enhance user experience.",
+      "Consuming microservices and REST APIs while optimizing frontend performance.",
+      "Working with SQL and MongoDB databases for data-driven features.",
+      "Creating automated tests using Cypress and Selenium to ensure system stability."
+    ],
+    "bizflowTitle": "Functional Analyst – Bizflow",
+    "bizflowPeriod": "Nov 2021 – May 2023",
+    "bizflowResp": [
+      "Developed functional modules using JavaScript and SQL.",
+      "Created automated reports and dashboards for internal teams.",
+      "Collaborated with development, QA, and support teams to define solutions.",
+      "Produced technical documentation and gathered requirements from clients."
+    ],
+    "systemsEngineering": "Bachelor's Degree in Systems Engineering",
+    "untels": "National Technological University of South Lima (UNTELS)",
+    "frontendReactCoderhouse": "Frontend Development with React",
+    "coderhouse": "CoderHouse",
+    "intermediateEnglish": "Intermediate English",
+    "untelsInstitution": "National Technological University of South Lima (UNTELS)",
+    "online": "Online",
+    "reactJsCoderhouse": "React JS – CoderHouse",
+    "javascriptCoderhouse": "JavaScript – CoderHouse",
+    "mongodbUdemy": "MongoDB – Udemy",
+    "scrumCertified": "Scrum Fundamentals Certified (SFC™)",
+    "ibmInstana": "IBM automation intermediate instana – Credly"
+  },
+  "contact": {
+    "contactMe": "Contact Me",
+    "description": "Let's work together! Feel free to reach out for opportunities or just to say hello.",
+    "startConversation": "Let's Start a Conversation",
+    "conversationDescription": "I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology. Feel free to reach out through any of the channels below.",
+    "quickConnect": "Quick Connect",
+    "sendMessageTitle": "Send a Message",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "sendMessage": "Send Message",
+    "sending": "Sending...",
+    "messageSent": "Message sent successfully!",
+    "messageError": "Failed to send message. Please try again.",
+    "location": "Location",
+    "phone": "Phone"
+  },
+  "footer": {
+    "thanksForVisiting": "Thanks for Visiting!",
+    "description": "This portfolio showcases my journey as a Computer Science student passionate about open-source, Linux, and cloud technologies. Let's build something amazing together!",
+    "hostedWith": "Hosted with",
+    "on": "on",
+    "backToTop": "Back to Top",
+    "viewSource": "View Source",
+    "quote": "Learn deeply, build simply, and let the code speak.",
+    "copyright": "All rights reserved."
+  },
+  "language": {
+    "switch": "Switch Language"
+  },
+  "404": {
+    "title": "Page Not Found",
+    "description": "The page you're looking for seems to have wandered off into the digital void. Don't worry, even the best developers encounter 404s!",
+    "requestedPage": "requested-page",
+    "noSuchFile": "No such file or directory",
+    "nothingHere": "nothing_here.txt",
+    "goHome": "Go Home",
+    "goBack": "Go Back"
+  }
+}
