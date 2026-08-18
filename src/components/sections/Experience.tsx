@@ -41,11 +41,14 @@ const getEducation = (t: (key: string) => string) => [
 ];
 
 const getCertifications = (t: (key: string) => string) => [
-  t("experience.reactJsCoderhouse"),
-  t("experience.javascriptCoderhouse"),
-  t("experience.mongodbUdemy"),
-  t("experience.scrumCertified"),
-  t("experience.ibmInstana")
+  { name: t("experience.reactJsCoderhouse") },
+  { name: t("experience.javascriptCoderhouse") },
+  { name: t("experience.mongodbUdemy") },
+  { name: t("experience.androidKotlinUdemy") },
+  { name: t("experience.javaBluejUdemy") },
+  { name: t("experience.scrumCertified") },
+  { name: t("experience.ibmInstana") },
+  { name: t("experience.awsCloudPractitioner"), badge: t("experience.cloudBadge") },
 ];
 
 export default function Experience() {
@@ -255,13 +258,18 @@ export default function Experience() {
                     >
                       <div className="w-2 h-2 rounded-full bg-blue-400 flex-shrink-0"></div>
                       <span
-                        className="text-white/90 font-medium"
+                        className="text-white/90 font-medium flex-1"
                         style={{
                           fontSize: "clamp(0.875rem, 2.5vw, 1rem)",
                         }}
                       >
-                        {cert}
+                        {cert.name}
                       </span>
+                      {cert.badge && (
+                        <span className="px-2 py-0.5 text-xs font-semibold rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/40 flex-shrink-0">
+                          {cert.badge}
+                        </span>
+                      )}
                     </div>
                   ))}
                 </div>

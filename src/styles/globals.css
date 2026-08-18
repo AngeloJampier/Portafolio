@@ -4,6 +4,26 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
 
+/*
+ * Design tokens (spec section 5.2 of requeriments.md).
+ * Defined here as CSS variables so components can reuse them via
+ * arbitrary Tailwind values (e.g. bg-[var(--cta)]) instead of hardcoding hex.
+ */
+:root {
+    --bg: #0B1220;
+    --panel: #141F3D;
+    --border: #253156;
+    --primary: #3B82F6;
+    --primary-light: #60A5FA;
+    --secondary: #34D399;
+    /* CTA accent (Get In Touch / Send Message buttons only). Deliberately a
+       separate token from any project's brand/accent color (e.g. Vapi's
+       card uses #F59E0B independently, defined in Projects.tsx) — don't
+       reuse this variable for project accents or vice versa. */
+    --cta: #FB6B4A;
+    --cta-hover: #FC8563;
+}
+
 @layer base {
     html {
         @apply scroll-smooth;
@@ -76,9 +96,21 @@
     .glass-card {
         @apply glass p-5 sm:p-6 md:p-7 lg:p-8;
         transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        /* GPU acceleration */
+        /* GPU acceleration on the axis that actually animates (hover) only.
+           A permanent `will-change: transform` here — combined with the
+           navbar's backdrop-filter blur — is the most likely cause of the
+           "ghost text behind a blurry strip" reported after scrolling:
+           browsers can leave a stale compositing snapshot under a
+           backdrop-filter when a `will-change` layer sits behind it
+           indefinitely. Promoting to its own layer only on :hover avoids
+           that while keeping the perf win during the actual animation. */
         transform: translateZ(0);
-        will-change: transform;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+        .glass-card:hover {
+            will-change: transform;
+        }
     }
 
     /* Responsive hover effects - only on devices that support hover */
@@ -101,12 +133,16 @@
         min-height: 48px;
         min-width: 48px;
         transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-        /* GPU acceleration */
+        /* GPU acceleration only while actually animating — see the note on
+           .glass-card above re: backdrop-filter ghosting. */
         transform: translateZ(0);
-        will-change: transform;
     }
 
     @media (hover: hover) and (pointer: fine) {
+        .glass-button:hover {
+            will-change: transform;
+        }
+
         .high-end-device .glass-button:hover {
             background-color: rgba(255, 255, 255, 0.2);
             transform: translateZ(0) scale(1.05);
@@ -114,6 +150,49 @@
 
         .low-end-device .glass-button:hover {
             background-color: rgba(255, 255, 255, 0.18);
+        }
+    }
+
+    /* Primary CTA — Get In Touch / Send Message (spec 5.4).
+       !important is used deliberately: .btn-primary/.btn-secondary layer on
+       top of .glass-button (for sizing/touch-target) and must win over the
+       more specific `.high-end-device .glass-button:hover` background rule
+       above regardless of which device class is active. */
+    .btn-primary {
+        background: var(--cta) !important;
+        border: 1px solid var(--cta) !important;
+        /* Dark warm tone for contrast against the coral CTA — verified
+           6.66:1 (7.90:1 on hover) against WCAG AA's 4.5:1 minimum. */
+        color: #200803 !important;
+        transition: background-color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+        .btn-primary:hover {
+            background: var(--cta-hover) !important;
+            border-color: var(--cta-hover) !important;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px -4px rgba(251, 107, 74, 0.4);
+        }
+    }
+
+    .btn-primary:focus-visible {
+        outline: 2px solid var(--cta-hover);
+        outline-offset: 2px;
+    }
+
+    /* Secondary — Resume (spec 5.4): outline in the primary accent. */
+    .btn-secondary {
+        background: transparent !important;
+        border: 1.5px solid var(--primary) !important;
+        color: var(--primary-light) !important;
+        transition: background-color 200ms ease, border-color 200ms ease;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+        .btn-secondary:hover {
+            background: rgba(59, 130, 246, 0.12) !important;
+            border-color: var(--primary-light) !important;
         }
     }
 

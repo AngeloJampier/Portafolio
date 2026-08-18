@@ -6,16 +6,16 @@ import { FiTerminal } from "react-icons/fi";
 import { useLanguage } from "@/hooks/useLanguage";
 
 const getTerminalCommands = (t: (key: string) => string) => [
-  { command: "$ whoami", output: "angelo@frontend-developer" },
+  { command: "$ whoami", output: "angelo@ai-engineer" },
   { command: "$ cat /etc/os-release", output: "React 18 / TypeScript / Node.js" },
-  { command: "$ uptime", output: "3+ years of frontend development experience" },
+  { command: "$ uptime", output: "AI Engineer desde 2024 · +1 año integrando IA Generativa en producción" },
   {
     command: "$ ls ~/skills/",
-    output: "react  react-native  typescript  tailwind  cypress  ai-integration",
+    output: "react  react-native  angular  node.js  ai-integration  langchain  rag",
   },
   {
     command: "$ echo $MOTTO",
-    output: `"${t('developmentPhilosophy')}"`,
+    output: `"${t('about.philosophy')}"`,
   },
 ];
 

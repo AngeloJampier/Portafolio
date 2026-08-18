@@ -23,7 +23,7 @@
     "passionate": "Apasionado por la tecnología, el software de código abierto y el aprendizaje continuo",
     "hello": "¡Hola Mundo! 🌍",
     "description1": "Soy Angelo, un apasionado Desarrollador Frontend con experiencia en React, React Native y tecnologías web modernas. Mi viaje en tecnología comenzó con la curiosidad por crear interfaces hermosas y ha evolucionado hacia una dedicación para construir aplicaciones eficientes y escalables.",
-    "description2": "Con más de 3 años de experiencia en desarrollo frontend, me he especializado en crear interfaces modernas, optimizar el rendimiento e integrar características de IA en aplicaciones fáciles de usar.",
+    "description2": "Como AI Engineer desde 2024, con más de 1 año integrando IA Generativa en producción, me he especializado en crear interfaces modernas, optimizar el rendimiento e integrar características de IA en aplicaciones fáciles de usar.",
     "whatDrivesMe": "Lo que me motiva 🚀",
     "drives": [
       "Crear interfaces de usuario modernas y responsivas con React y React Native",
@@ -36,9 +36,15 @@
   "skills": {
     "skillsTechnologies": "Habilidades y Tecnologías",
     "comprehensive": "Un conjunto completo de herramientas construido a través de experiencia práctica y aprendizaje continuo",
-    "programmingLanguages": "Tecnologías Frontend",
-    "stylingUi": "Estilos y UI",
-    "toolsTesting": "Herramientas y Testing",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "databases": "Bases de Datos",
+      "aiApplied": "IA — Aplicado Profesionalmente",
+      "aiLearning": "IA — En Fortalecimiento",
+      "qaTesting": "QA / Testing",
+      "tools": "Herramientas y Metodologías"
+    },
     "learningJourney": "Trayectoria de Aprendizaje",
     "journey": {
       "aiIntegration": {
@@ -68,23 +74,68 @@
       "angular": "Angular",
       "typescript": "TypeScript",
       "javascript": "JavaScript",
-      "html5": "HTML5",
-      "css3": "CSS3",
       "tailwind": "Tailwind CSS",
-      "materialUi": "Material UI",
       "git": "Git",
       "github": "GitHub",
       "cypress": "Cypress",
-      "selenium": "Selenium"
+      "selenium": "Selenium",
+      "nodejs": "Node.js",
+      "dotnet": ".NET",
+      "restApis": "APIs REST / Microservicios",
+      "sqlServer": "SQL Server",
+      "mysql": "MySQL",
+      "mongodb": "MongoDB",
+      "llmIntegration": "Integración de LLMs (vía API)",
+      "aiApiIntegration": "AI API Integration",
+      "dataFlow": "Data → Model → API → App",
+      "aws": "AWS",
+      "azure": "Azure",
+      "python": "Python",
+      "langchain": "LangChain",
+      "crewai": "CrewAI",
+      "rag": "Arquitecturas RAG",
+      "aiAgents": "AI Agents",
+      "mcp": "MCP",
+      "vectorDb": "Bases de Datos Vectoriales",
+      "embeddings": "Embeddings",
+      "promptEngineering": "Prompt Engineering",
+      "functionalTesting": "Pruebas Funcionales (QAS)",
+      "azureDevops": "Azure DevOps",
+      "jira": "Jira",
+      "postman": "Postman",
+      "scrum": "Scrum"
     }
   },
   "projects": {
     "featuredProjects": "Proyectos Destacados",
-    "showcase": "Una muestra de mi trabajo en desarrollo frontend, aplicaciones móviles y proyectos de integración de IA",
+    "showcase": "Una muestra de mi trabajo en ingeniería de IA, desarrollo frontend y aplicaciones móviles",
     "viewGithub": "Ver Perfil de GitHub",
     "exploreMore": "Explorar Más Proyectos",
     "moreDescription": "¡Revisa mi perfil de GitHub para más proyectos, contribuciones y muestras de código. Siempre estoy trabajando en algo nuevo!",
     "keyContributions": "Contribuciones Clave",
+    "aiProjectsTitle": "Proyectos de IA",
+    "fullstackProjectsTitle": "Proyectos Fullstack",
+    "privateProject": "Proyecto Privado",
+    "vapi": {
+      "title": "Vapi — Agente de Voz IA para Cobranzas (Finanty)",
+      "role": "AI Engineer",
+      "description": "Implementación de un agente de voz basado en IA (Vapi + ElevenLabs + GPT-4) para automatizar llamadas de cobranza y recordatorio de pago para Finanty. Diseño del flujo conversacional para gestionar el proceso de cobro de forma automatizada, reduciendo la intervención manual del equipo de cobranzas.",
+      "contributions": [
+        "Diseñé el flujo conversacional completo para llamadas de cobranza en lenguaje natural.",
+        "Integré Vapi con síntesis de voz de ElevenLabs y GPT-4 para conversaciones naturales y contextuales.",
+        "Reduje la carga manual del equipo de cobranzas mediante la automatización de llamadas."
+      ]
+    },
+    "miasoft": {
+      "title": "MiaSoft — Asistente de IA para Gestión Documental",
+      "role": "AI Engineer",
+      "description": "Iniciativa interna de Moventi: un asistente de IA para la carga y organización automática de documentación de proyectos, con generación automática de resúmenes diarios para Project Managers.",
+      "contributions": [
+        "Construí el pipeline de IA para la ingesta y organización automática de documentos.",
+        "Implementé la generación automática de resúmenes diarios para Project Managers usando IA generativa.",
+        "Reduje la carga manual de documentación para los equipos de proyecto."
+      ]
+    },
     "gasonet": {
       "title": "Gasonet — Plataforma de Gestión de Suministro de Combustible",
       "role": "Desarrollador Frontend / QA Funcional",
@@ -96,26 +147,16 @@
         "Ejecuté pruebas funcionales, seguimiento de defectos y generé evidencia QA para ciclos de liberación."
       ]
     },
-    "redcol": {
-      "title": "REDCOL — Backoffice Administrativo y Gestión de Flota",
-      "role": "Desarrollador Frontend y Analista Funcional",
-      "description": "Plataforma de backoffice para gestionar usuarios, solicitudes de combustible, vehículos de flota, tarjetas inteligentes/sensores y dashboards de consumo para control operativo.",
-      "contributions": [
-        "Desarrollé módulos principales del backoffice usando Angular, incluyendo login, manejo de roles, UI base y flujo de navegación.",
-        "Diseñé flujos funcionales completos, manejo de sesiones y reglas de validación en todo el sistema.",
-        "Creé documentación técnica, historias de usuario y casos de prueba para la primera liberación de la plataforma."
-      ]
-    },
     "adelaHR": {
-      "title": "AdelaHR — Plataforma de Recursos Humanos Móvil y Web",
-      "role": "Desarrollador React • Ingeniero QA • Analista Funcional",
-      "description": "Una solución digital de RRHH para empresas, incluyendo seguimiento de asistencia, documentos de empleados, boletas de pago, solicitudes de crédito y procesos administrativos. Cuenta con versión web (Angular) y aplicación móvil (React Native).",
+      "title": "AdelaHR / ms-llanqay — Plataforma de Recursos Humanos",
+      "role": "Desarrollador React y Angular • Ingeniero QA • Analista Funcional",
+      "description": "Una solución digital de RRHH para empresas, incluyendo seguimiento de asistencia, documentos de empleados, boletas de pago, solicitudes de crédito y procesos administrativos — incluye el rediseño del módulo Administrador. Frontend web en Angular, app móvil en React Native y backend de microservicios en Java/Spring Boot. (Anteriormente conocido como REDCOL–Llanqay.)",
       "contributions": [
         "Desarrollé características para la aplicación React Native, incluyendo autenticación, asistencia, documentación y vistas de dashboard.",
-        "Implementé la plataforma Web en Angular, ajustando pantallas de UI, integraciones y reglas de negocio.",
-        "Automatizé escenarios de pruebas end-to-end usando Cypress, asegurando confiabilidad de flujos críticos.",
+        "Implementé y rediseñé la plataforma Web en Angular, incluyendo el módulo Administrador, integraciones y reglas de negocio.",
+        "Automaticé escenarios de pruebas end-to-end usando Cypress, asegurando confiabilidad de flujos críticos.",
         "Diseñé la matriz completa de pruebas QA, recopilé requerimientos y realicé análisis funcional detallado.",
-        "Mejoré interacciones UX/UI y proporcioné soporte para pruebas de integración backend."
+        "Mejoré interacciones UX/UI y proporcioné soporte para pruebas de integración de los microservicios Java/Spring Boot."
       ]
     }
   },
@@ -153,8 +194,12 @@
     "reactJsCoderhouse": "React JS – CoderHouse",
     "javascriptCoderhouse": "JavaScript – CoderHouse",
     "mongodbUdemy": "MongoDB – Udemy",
+    "androidKotlinUdemy": "Android y Kotlin – Udemy",
+    "javaBluejUdemy": "Java y BlueJ – Udemy",
     "scrumCertified": "Scrum Fundamentals Certified (SFC™)",
-    "ibmInstana": "IBM automation intermediate instana – Credly"
+    "ibmInstana": "IBM automation intermediate instana – Credly",
+    "awsCloudPractitioner": "AWS Certified Cloud Practitioner Essentials – AWS",
+    "cloudBadge": "Cloud"
   },
   "contact": {
     "contactMe": "Contáctame",
