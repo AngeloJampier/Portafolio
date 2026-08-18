@@ -167,7 +167,7 @@ export default function Footer() {
               </motion.a>
               <span className="hidden xs:inline">•</span>
               <motion.a
-                href="https://github.com/AngeloJampier/portfolio"
+                href="https://github.com/AngeloJampier/portafolio"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.05 }}

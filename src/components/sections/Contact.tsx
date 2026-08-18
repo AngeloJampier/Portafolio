@@ -702,7 +702,7 @@ export default function Contact() {
                       disabled={isSubmitting}
                       whileHover={{ scale: isSubmitting ? 1 : 1.02 }}
                       whileTap={{ scale: isSubmitting ? 1 : 0.98 }}
-                      className={`button-responsive w-full glass-button glow-border font-semibold rounded-xl flex items-center justify-center gap-3 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 focus:ring-offset-transparent ${
+                      className={`button-responsive w-full glass-button btn-primary font-semibold rounded-xl flex items-center justify-center gap-3 focus:outline-none focus:ring-2 focus:ring-amber-300 focus:ring-offset-2 focus:ring-offset-transparent ${
                         isSubmitting ? "opacity-70 cursor-not-allowed" : ""
                       }`}
                     >

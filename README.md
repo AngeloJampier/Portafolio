@@ -2,7 +2,7 @@
 
 A modern, glassmorphism-style portfolio website built with Next.js, TypeScript, and Tailwind CSS. This portfolio showcases the work and skills of Angelo Calvo Pimentel, a passionate Frontend Developer specializing in React and React Native.
 
-🚀 **[View Live Demo](https://angelo-portfolio.vercel.app)** (Coming Soon) | 📖 **[Setup Guide](SETUP_GUIDE.md)** | 🐛 **[Report Issue](https://github.com/AngeloJampier/portfolio/issues)**
+🚀 **[View Live Demo](https://angelo-portfolio.vercel.app)** (Coming Soon) | 📖 **[Setup Guide](SETUP_GUIDE.md)** | 🐛 **[Report Issue](https://github.com/AngeloJampier/portafolio/issues)**
 
 ## 🌟 Features
 
@@ -38,7 +38,7 @@ A modern, glassmorphism-style portfolio website built with Next.js, TypeScript, 
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/AngeloJampier/portfolio.git
+   git clone https://github.com/AngeloJampier/portafolio.git
    cd portfolio
    ```
 
@@ -218,8 +218,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Angelo Calvo Pimentel** - [GitHub](https://github.com/AngeloJampier/) - [LinkedIn](https://www.linkedin.com/in/angelojampierre/) - [Email](mailto:angelo.20jcp@gmail.com)
 
-Project Link: [https://github.com/AngeloJampier/portfolio](https://github.com/AngeloJampier/portfolio)
-Live Demo: [https://angelo-portfolio.vercel.app](https://angelo-portfolio.vercel.app) (Coming Soon)
+Project Link: [https://github.com/AngeloJampier/portafolio](https://github.com/AngeloJampier/portafolio)
+Live Demo: [https://angelo-portafolio.vercel.app](https://angelo-portfolio.vercel.app) (Coming Soon)
 
 ---
 

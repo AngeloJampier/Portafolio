@@ -74,7 +74,7 @@ export default function Hero() {
    */
   const handleResumeClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     // Check if resume exists by attempting to fetch it
-    fetch("/CV_Angelo_Calvo_Pimentel (2).pdf", { method: "HEAD" })
+    fetch("/CV_Angelo_Calvo_Pimentel_AI_Engineer.pdf", { method: "HEAD" })
       .then((response) => {
         if (!response.ok) {
           // Resume not found, prevent default and show message
@@ -175,7 +175,7 @@ export default function Hero() {
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
               onClick={scrollToContact}
-              className="w-full xs:w-auto glass-button glow-border px-6 sm:px-8 md:px-10 py-3.5 sm:py-4 md:py-4.5 font-semibold rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 focus:ring-offset-transparent min-h-[52px]"
+              className="w-full xs:w-auto glass-button btn-primary px-6 sm:px-8 md:px-10 py-3.5 sm:py-4 md:py-4.5 font-semibold rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-300 focus:ring-offset-2 focus:ring-offset-transparent min-h-[52px]"
               style={{
                 fontSize: "clamp(1rem, 2.5vw, 1.125rem)",
               }}
@@ -185,13 +185,13 @@ export default function Hero() {
             </motion.button>
 
             <motion.a
-              href="/CV_Angelo_Calvo_Pimentel (2).pdf"
+              href="/CV_Angelo_Calvo_Pimentel_AI_Engineer.pdf"
               target="_blank"
               rel="noopener noreferrer"
               onClick={handleResumeClick}
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
-              className="w-full xs:w-auto glass-button px-6 sm:px-8 md:px-10 py-3.5 sm:py-4 md:py-4.5 font-semibold rounded-xl flex items-center justify-center gap-2 sm:gap-3 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 focus:ring-offset-transparent min-h-[52px]"
+              className="w-full xs:w-auto glass-button btn-secondary px-6 sm:px-8 md:px-10 py-3.5 sm:py-4 md:py-4.5 font-semibold rounded-xl flex items-center justify-center gap-2 sm:gap-3 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 focus:ring-offset-transparent min-h-[52px]"
               style={{
                 fontSize: "clamp(1rem, 2.5vw, 1.125rem)",
               }}

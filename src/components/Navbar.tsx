@@ -126,7 +126,7 @@ export default function Navbar() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
-      className={`fixed top-0 left-0 right-0 z-[60] transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-[60] isolate transition-all duration-300 ${
         scrolled ? "glass border-b border-white/10" : "bg-transparent"
       }`}
     >
@@ -174,7 +174,7 @@ export default function Navbar() {
                 aria-label={`Navigate to ${item.name} section`}
               >
                 {item.name}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-cyan-400 group-hover:w-full transition-all duration-300" />
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-cyan-400 group-hover:w-full transition-all duration-200 ease-out" />
               </motion.button>
             ))}
           </div>

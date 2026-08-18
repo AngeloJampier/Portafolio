@@ -23,7 +23,7 @@
     "passionate": "Passionate about technology, open-source software, and continuous learning",
     "hello": "Hello, World! 🌍",
     "description1": "I'm Angelo, a passionate Frontend Developer with experience in React, React Native, and modern web technologies. My journey in tech began with a curiosity for creating beautiful user interfaces and has evolved into a dedication to building efficient, scalable applications.",
-    "description2": "With over 3 years of experience in frontend development, I've specialized in creating modern interfaces, optimizing performance, and integrating AI features into user-friendly applications.",
+    "description2": "As an AI Engineer since 2024, with over 1 year integrating Generative AI into production, I've specialized in creating modern interfaces, optimizing performance, and integrating AI features into user-friendly applications.",
     "whatDrivesMe": "What Drives Me 🚀",
     "drives": [
       "Creating modern, responsive user interfaces with React and React Native",
@@ -36,9 +36,15 @@
   "skills": {
     "skillsTechnologies": "Skills & Technologies",
     "comprehensive": "A comprehensive toolkit built through hands-on experience and continuous learning",
-    "programmingLanguages": "Frontend Technologies",
-    "stylingUi": "Styling & UI",
-    "toolsTesting": "Tools & Testing",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "databases": "Databases",
+      "aiApplied": "AI — Applied Professionally",
+      "aiLearning": "AI — Currently Strengthening",
+      "qaTesting": "QA / Testing",
+      "tools": "Tools & Methodologies"
+    },
     "learningJourney": "Learning Journey",
     "journey": {
       "aiIntegration": {
@@ -68,23 +74,68 @@
       "angular": "Angular",
       "typescript": "TypeScript",
       "javascript": "JavaScript",
-      "html5": "HTML5",
-      "css3": "CSS3",
       "tailwind": "Tailwind CSS",
-      "materialUi": "Material UI",
       "git": "Git",
       "github": "GitHub",
       "cypress": "Cypress",
-      "selenium": "Selenium"
+      "selenium": "Selenium",
+      "nodejs": "Node.js",
+      "dotnet": ".NET",
+      "restApis": "REST APIs / Microservices",
+      "sqlServer": "SQL Server",
+      "mysql": "MySQL",
+      "mongodb": "MongoDB",
+      "llmIntegration": "LLM Integration (via API)",
+      "aiApiIntegration": "AI API Integration",
+      "dataFlow": "Data → Model → API → App",
+      "aws": "AWS",
+      "azure": "Azure",
+      "python": "Python",
+      "langchain": "LangChain",
+      "crewai": "CrewAI",
+      "rag": "RAG Architectures",
+      "aiAgents": "AI Agents",
+      "mcp": "MCP",
+      "vectorDb": "Vector Databases",
+      "embeddings": "Embeddings",
+      "promptEngineering": "Prompt Engineering",
+      "functionalTesting": "Functional Testing (QAS)",
+      "azureDevops": "Azure DevOps",
+      "jira": "Jira",
+      "postman": "Postman",
+      "scrum": "Scrum"
     }
   },
   "projects": {
     "featuredProjects": "Featured Projects",
-    "showcase": "A showcase of my work in frontend development, mobile apps, and AI integration projects",
+    "showcase": "A showcase of my work in AI engineering, frontend development, and mobile apps",
     "viewGithub": "View GitHub Profile",
     "exploreMore": "Explore More Projects",
     "moreDescription": "Check out my GitHub profile for more projects, contributions, and code samples. I'm always working on something new!",
     "keyContributions": "Key Contributions",
+    "aiProjectsTitle": "AI Projects",
+    "fullstackProjectsTitle": "Fullstack Projects",
+    "privateProject": "Private Project",
+    "vapi": {
+      "title": "Vapi — AI Voice Agent for Collections (Finanty)",
+      "role": "AI Engineer",
+      "description": "Implementation of an AI-based voice agent (Vapi + ElevenLabs + GPT-4) to automate collection and payment-reminder calls for Finanty. Designed the end-to-end conversational flow to manage the collection process automatically, reducing manual intervention from the collections team.",
+      "contributions": [
+        "Designed the end-to-end conversational flow for natural-language collection calls.",
+        "Integrated Vapi with ElevenLabs voice synthesis and GPT-4 for natural, context-aware conversations.",
+        "Reduced manual workload for the collections team through call automation."
+      ]
+    },
+    "miasoft": {
+      "title": "MiaSoft — AI Assistant for Document Management",
+      "role": "AI Engineer",
+      "description": "Internal initiative at Moventi: an AI assistant for automatic upload and organization of project documentation, with AI-generated daily summaries for Project Managers.",
+      "contributions": [
+        "Built the AI-powered document ingestion and organization pipeline.",
+        "Implemented automatic daily-summary generation for Project Managers using generative AI.",
+        "Reduced manual documentation overhead for project teams."
+      ]
+    },
     "gasonet": {
       "title": "Gasonet — Fuel Supply Management Platform",
       "role": "Frontend Developer / QA Functional",
@@ -96,26 +147,16 @@
         "Executed functional testing, defect tracking, and generated QA evidence for release cycles."
       ]
     },
-    "redcol": {
-      "title": "REDCOL — Administrative Backoffice & Fleet Management",
-      "role": "Frontend Developer & Functional Analyst",
-      "description": "Backoffice platform for managing users, fuel requests, fleet vehicles, smart cards/sensors, and consumption dashboards for operational control.",
-      "contributions": [
-        "Developed core modules of the backoffice using Angular, including login, role handling, UI base, and navigation flow.",
-        "Designed complete functional flows, session handling, and validation rules across the system.",
-        "Created technical documentation, user stories, and test cases for the first release of the platform."
-      ]
-    },
     "adelaHR": {
-      "title": "AdelaHR — Human Resources Mobile & Web Platform",
-      "role": "React Developer • QA Engineer • Functional Analyst",
-      "description": "A digital HR solution for companies, including attendance tracking, employee documents, payroll slips, credit requests, and administrative processes. Features both a web version (Angular) and a mobile app (React Native).",
+      "title": "AdelaHR / ms-llanqay — Human Resources Platform",
+      "role": "React & Angular Developer • QA Engineer • Functional Analyst",
+      "description": "A digital HR solution for companies, including attendance tracking, employee documents, payroll slips, credit requests, and administrative processes — including a redesign of the Administrator module. Web frontend in Angular, mobile app in React Native, and backend microservices in Java/Spring Boot. (Formerly known as REDCOL–Llanqay.)",
       "contributions": [
         "Developed features for the React Native app, including authentication, attendance, documentation, and dashboard views.",
-        "Implemented the Web platform in Angular, adjusting UI screens, integrations, and business rules.",
+        "Implemented and redesigned the Angular web platform, including the Administrator module, integrations, and business rules.",
         "Automated end-to-end test scenarios using Cypress, ensuring reliability of critical workflows.",
         "Designed the full QA test matrix, gathered requirements, and performed detailed functional analysis.",
-        "Improved UX/UI interactions and provided support for backend integration testing."
+        "Improved UX/UI interactions and provided support for Java/Spring Boot microservices integration testing."
       ]
     }
   },
@@ -153,8 +194,12 @@
     "reactJsCoderhouse": "React JS – CoderHouse",
     "javascriptCoderhouse": "JavaScript – CoderHouse",
     "mongodbUdemy": "MongoDB – Udemy",
+    "androidKotlinUdemy": "Android and Kotlin – Udemy",
+    "javaBluejUdemy": "Java and BlueJ – Udemy",
     "scrumCertified": "Scrum Fundamentals Certified (SFC™)",
-    "ibmInstana": "IBM automation intermediate instana – Credly"
+    "ibmInstana": "IBM automation intermediate instana – Credly",
+    "awsCloudPractitioner": "AWS Certified Cloud Practitioner Essentials – AWS",
+    "cloudBadge": "Cloud"
   },
   "contact": {
     "contactMe": "Contact Me",
